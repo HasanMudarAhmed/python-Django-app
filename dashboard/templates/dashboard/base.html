@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{% block title %}Hasan's Django{% endblock %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    nav a { margin-right: 12px; }
+    .card { padding: 16px; border: 1px solid #ddd; border-radius: 8px; }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/">Home</a>
+  <a href="/about/">About</a>
+  <a href="/basics/">Basics</a>
+  <a href="/accounts/login/">Login</a>
+  <a href="/accounts/register/">Register</a>
+  <a href="/items/">Items</a>
+  <a href="/items/add/">Add Item</a>
+  <a href="/hasan/">Hasan</a>
+</nav>
+  <hr />
+  {% block content %}{% endblock %}
+</body>
+</html>

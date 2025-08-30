@@ -1,0 +1,11 @@
+{% extends "dashboard/base.html" %}
+{% block title %}Add Item{% endblock %}
+{% block content %}
+  <h1>Add Item</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}   <!-- هذا يعرض كل الحقول من ItemForm -->
+    <button type="submit">Save</button>
+  </form>
+  <p><a href="/items/">← Back to items</a></p>
+{% endblock %}

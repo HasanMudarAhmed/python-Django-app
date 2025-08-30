@@ -1,0 +1,20 @@
+{% extends "dashboard/base.html" %}
+{% block title %}Basics{% endblock %}
+{% block content %}
+  <div class="card">
+    <h1>Python Basics (via Django)</h1>
+
+    <p><strong>Name:</strong> {{ name }}</p>
+    <p><strong>Age:</strong> {{ age }}</p>
+
+    <p><strong>Numbers:</strong>
+      {% for n in numbers %}
+        {{ n }}{% if not forloop.last %}, {% endif %}
+      {% endfor %}
+    </p>
+
+    <p><strong>User:</strong> {{ user.name }} from {{ user.city }}</p>
+
+    <p><strong>Greeting:</strong> {{ greeting }}</p>
+  </div>
+{% endblock %}
